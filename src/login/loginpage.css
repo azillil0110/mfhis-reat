@@ -1,0 +1,125 @@
+.left-section {
+  background-color: rgb(143, 4, 4);
+  height: 100%;
+  color: #ffffff;
+}
+
+.left-footer {
+  background-color: rgba(255, 255, 255, 0.5);
+  width: 50%;
+  padding: 20px 0px;
+  position: fixed;
+  bottom: 0;
+  display: flex;
+  color: black;
+  justify-content: space-between;
+}
+
+.left-footer,
+p {
+  margin: 0;
+  font-size: 10px;
+}
+
+.footer-container {
+  display: block;
+  max-width: 100px;
+}
+
+.no-col-gap {
+  column-gap: 0px;
+}
+
+.footer-compnent {
+  margin-left: 20px;
+}
+
+.right-section {
+  position: relative;
+  background-image: url(../assets/bulsupic.jpg);
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  color: white;
+}
+
+.right-section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background-color: rgba(255, 255, 255, 0.7); /* darker overlay */
+  z-index: 0;
+}
+
+.right-section-container {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+
+.form-container{
+    background-color: rgba(255, 255, 255, 0.9);
+    color: black;
+    text-align: center;
+    height: 420px;
+    padding: 30px;
+    border-radius: 20px;
+    max-width: 430px;
+
+}
+
+.login-form{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    padding: 0px 25px;
+    text-align: left;
+}
+
+.form-container a{
+    color: rgb(112, 112, 112);
+    font-style: normal;
+    font-size: smaller;
+}
+.form-container a:hover{
+    color:#815eff;
+    font-style: normal;
+    font-size: smaller;
+}
+
+
+.form-container .login-form > label{
+    font-size: small;
+}
+
+
+
+
+.form-heading{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+.form-heading h2{
+    color: #A60212;
+    font-size: xx-large;
+    margin: 0px;
+}
+
+
+.form-heading p{
+    font-size: small;
+    max-width: 300px;
+}
+.right-section > form {
+  display: flex;
+  justify-content: center;
+}
